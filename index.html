@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <title>Financieel Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        h2 {
+            color: #333;
+        }
+        h3 {
+            margin-top: 20px;
+            margin-bottom: 5px;
+        }
+        #dashboard div {
+            margin-left: 20px;
+        }
+        button {
+            margin-right: 10px;
+            padding: 5px 15px;
+        }
+        select {
+            margin: 20px 0;
+            padding: 5px;
+        }
+        .active {
+            background-color: #007BFF;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <h2>Financieel Dashboard</h2>
+
+    <!-- Dataset knoppen -->
+    <div>
+        <button id="btnIncome" class="active">Inkomsten</button>
+        <button id="btnExpense">Uitgaven</button>
+    </div>
+
+    <!-- Samenvattingstype dropdown -->
+    <label for="summaryType">Selecteer samenvatting:</label>
+    <select id="summaryType">
+        <option value="per_maand">Per maand</option>
+        <option value="laatste_12_maanden">Laatste 12 maanden</option>
+        <option value="laatste_6_maanden">Laatste 6 maanden</option>
+        <option value="laatste_3_maanden">Laatste 3 maanden</option>
+        <option value="gemiddelde_huidig_jaar">Gemiddelde huidig jaar</option>
+    </select>
+
+    <!-- Dashboard container -->
+    <div id="dashboard">Laden...</div>
+
+    <!-- PapaParse voor CSV -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+
+    <script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const btnIncome = document.getElementById("btnIncome");
+        const btnExpense = document.getElementById("btnExpense");
+        const dropdown = document.getElementById("summaryType");
+        const dashboard = document.getElementById("dashboard");
+
+        let currentDataset = "income"; // "income" of "expense"
+
+        function formatMaand(maandStr) {
+            if (!maandStr) return "";
+            const [jaar, maand] = maandStr.split("-");
+            const maandenNamen = ["Januari","Februari","Maart","April","Mei","Juni","Juli","Augustus","September","Oktober","November","December"];
+            return `${maandenNamen[parseInt(maand)-1]} ${jaar}`;
+        }
+
+        function renderData(data) {
+            dashboard.innerHTML = "";
+
+            if (dropdown.value === "per_maand") {
+                // Groepeer per maand
+                const maanden = [...new Set(data.map(item => item.jaar_maand))];
+                maanden.forEach(maand => {
+                    const maandDiv = document.createElement("div");
+                    maandDiv.innerHTML = `<h3>${formatMaand(maand)}</h3>`;
+                    const maandData = data.filter(d => d.jaar_maand === maand);
+                    maandData.forEach(item => {
+                        const itemDiv = document.createElement("div");
+                        itemDiv.textContent = `${item.categorie}: €${item.bedrag}`;
+                        maandDiv.appendChild(itemDiv);
+                    });
+                    dashboard.appendChild(maandDiv);
+                });
+            } else {
+                // Overige samenvattingstypes
+                data.forEach(item => {
+                    const itemDiv = document.createElement("div");
+                    itemDiv.textContent = `${item.categorie}: €${item.bedrag}`;
+                    dashboard.appendChild(itemDiv);
+                });
+            }
+        }
+
+        function loadCSV() {
+            const filename = currentDataset === "income" ? "all_income_summaries.csv" : "all_expense_summaries.csv";
+            Papa.parse(filename, {
+                download: true,
+                header: true,
+                complete: function(results) {
+                    const summaryType = dropdown.value;
+                    const filtered = results.data.filter(d => d.samenvatting_type === summaryType);
+                    renderData(filtered);
+                }
+            });
+        }
+
+        // Knoppen events
+        btnIncome.addEventListener("click", () => {
+            currentDataset = "income";
+            btnIncome.classList.add("active");
+            btnExpense.classList.remove("active");
+            loadCSV();
+        });
+
+        btnExpense.addEventListener("click", () => {
+            currentDataset = "expense";
+            btnExpense.classList.add("active");
+            btnIncome.classList.remove("active");
+            loadCSV();
+        });
+
+        // Dropdown change
+        dropdown.addEventListener("change", loadCSV);
+
+        // Eerste keer laden
+        loadCSV();
+    });
+    </script>
+</body>
+</html>
