@@ -1,0 +1,106 @@
+categorie,jaar_maand,bedrag,samenvatting_type
+Eneco,2024-10,20.0,per_maand
+Eneco,2024-12,84.61,per_maand
+Eneco,2025-01,74.61,per_maand
+Eneco,2025-03,74.61,per_maand
+Eneco,2025-04,305.61,per_maand
+Eneco,2025-05,231.0,per_maand
+Eneco,2025-07,462.0,per_maand
+Eneco,2025-08,231.0,per_maand
+Huur + Jaarafrekening,2024-10,490.0,per_maand
+Huur + Jaarafrekening,2024-11,490.0,per_maand
+Huur + Jaarafrekening,2024-12,490.0,per_maand
+Huur + Jaarafrekening,2025-01,737.47,per_maand
+Huur + Jaarafrekening,2025-02,490.0,per_maand
+Huur + Jaarafrekening,2025-03,490.0,per_maand
+Huur + Jaarafrekening,2025-04,490.0,per_maand
+Huur + Jaarafrekening,2025-05,490.0,per_maand
+Huur + Jaarafrekening,2025-06,490.0,per_maand
+Huur + Jaarafrekening,2025-07,490.0,per_maand
+Huur + Jaarafrekening,2025-08,490.0,per_maand
+Huur + Jaarafrekening,2025-09,490.0,per_maand
+Internet,2024-10,55.53,per_maand
+Internet,2024-11,34.0,per_maand
+Internet,2024-12,34.0,per_maand
+Internet,2025-01,34.0,per_maand
+Internet,2025-02,34.0,per_maand
+Internet,2025-03,34.0,per_maand
+Internet,2025-04,34.0,per_maand
+Internet,2025-05,34.0,per_maand
+Internet,2025-06,34.0,per_maand
+Internet,2025-07,34.0,per_maand
+Internet,2025-08,34.0,per_maand
+Kansohji,2024-12,512.0,per_maand
+Kansohji,2025-03,540.0,per_maand
+Kansohji,2025-04,40.0,per_maand
+Kansohji,2025-08,414.0,per_maand
+Kayak,2024-11,225.0,per_maand
+Kayak,2025-06,370.0,per_maand
+Kayak,2025-08,156.56,per_maand
+Takeaway,2024-10,69.62,per_maand
+Takeaway,2024-11,121.5,per_maand
+Takeaway,2024-12,52.6,per_maand
+Takeaway,2025-01,75.5,per_maand
+Takeaway,2025-02,114.68,per_maand
+Takeaway,2025-03,14.0,per_maand
+Takeaway,2025-04,123.62,per_maand
+Takeaway,2025-05,56.95,per_maand
+Takeaway,2025-06,47.95,per_maand
+Takeaway,2025-07,72.6,per_maand
+Takeaway,2025-08,89.35,per_maand
+Takeaway,2025-09,19.29,per_maand
+Zen,2024-10,50.0,per_maand
+Zen,2024-11,170.0,per_maand
+Zen,2024-12,50.0,per_maand
+Zen,2025-01,50.0,per_maand
+Zen,2025-02,65.0,per_maand
+Zen,2025-03,50.0,per_maand
+Zen,2025-04,50.0,per_maand
+Zen,2025-05,202.0,per_maand
+Zen,2025-06,50.0,per_maand
+Zen,2025-07,150.0,per_maand
+Zen,2025-08,50.0,per_maand
+overige,2024-10,725.84,per_maand
+overige,2024-11,679.85,per_maand
+overige,2024-12,155.91,per_maand
+overige,2025-01,1705.64,per_maand
+overige,2025-02,688.99,per_maand
+overige,2025-03,403.82,per_maand
+overige,2025-04,3076.68,per_maand
+overige,2025-05,1569.02,per_maand
+overige,2025-06,1897.67,per_maand
+overige,2025-07,28285.33,per_maand
+overige,2025-08,532.24,per_maand
+overige,2025-09,368.89,per_maand
+Eneco,,123.62,laatste_12_maanden
+Huur + Jaarafrekening,,469.79,laatste_12_maanden
+Internet,,32.96,laatste_12_maanden
+Kansohji,,125.5,laatste_12_maanden
+Kayak,,62.63,laatste_12_maanden
+Takeaway,,69.86,laatste_12_maanden
+Zen,,78.08,laatste_12_maanden
+overige,,3310.08,laatste_12_maanden
+Eneco,,217.37,laatste_6_maanden
+Huur + Jaarafrekening,,490.0,laatste_6_maanden
+Internet,,34.0,laatste_6_maanden
+Kansohji,,165.67,laatste_6_maanden
+Kayak,,87.76,laatste_6_maanden
+Takeaway,,67.41,laatste_6_maanden
+Zen,,92.0,laatste_6_maanden
+overige,,5960.79,laatste_6_maanden
+Eneco,,231.0,laatste_3_maanden
+Huur + Jaarafrekening,,490.0,laatste_3_maanden
+Internet,,34.0,laatste_3_maanden
+Kansohji,,138.0,laatste_3_maanden
+Kayak,,175.52,laatste_3_maanden
+Takeaway,,69.97,laatste_3_maanden
+Zen,,83.33,laatste_3_maanden
+overige,,10238.41,laatste_3_maanden
+Eneco,,172.35,gemiddelde_huidig_jaar
+Huur + Jaarafrekening,,520.93,gemiddelde_huidig_jaar
+Internet,,34.0,gemiddelde_huidig_jaar
+Kansohji,,124.25,gemiddelde_huidig_jaar
+Kayak,,65.82,gemiddelde_huidig_jaar
+Takeaway,,74.33,gemiddelde_huidig_jaar
+Zen,,83.38,gemiddelde_huidig_jaar
+overige,,4769.92,gemiddelde_huidig_jaar
